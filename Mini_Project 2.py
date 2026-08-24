@@ -7,7 +7,7 @@ conn = mysql.connector.connect(
     host="localhost",
     port=3306,
     user="root",
-    password="233n1a05d8",
+    password="password",
     database="inventory_db"
 )
 
